@@ -40,3 +40,5 @@ cat /tmp/battery-out/entry.txt
 ![make.fun bounty](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1.svg)
 ![rank](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/fsrx123/phone-battery-3pct/rank.svg)
 ![reward](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/fsrx123/phone-battery-3pct/reward.svg)
+
+Entry for the make.fun bounty: https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1
